@@ -1,0 +1,21 @@
+sale_id,customer_name,product_category,quantity,unit_price,sale_date,email,phone,region,status
+1,Customer 1,Clothing,2,32.5,2026-04-02,customer1@company.com,12345670001,South,pending
+2,Customer 2,Food,3,45.0,2026-04-03,customer2@company.com,12345670002,East,shipped
+3,Customer 3,Books,4,57.5,2026-04-04,customer3@company.com,12345670003,West,completed
+4,Customer 4,Toys,5,70.0,2026-04-05,customer4@company.com,12345670004,Central,pending
+5,Customer 5,Electronics,6,82.5,2026-04-06,customer5@company.com,12345670005,North,shipped
+6,Customer 6,Clothing,7,95.0,2026-04-07,customer6@company.com,12345670006,South,completed
+7,Customer 7,Food,8,107.5,2026-04-08,customer7@company.com,12345670007,East,pending
+8,Customer 8,Books,9,120.0,2026-04-09,customer8@company.com,12345670008,West,shipped
+9,Customer 9,Toys,10,132.5,2026-04-10,customer9@company.com,12345670009,Central,completed
+10,Customer 10,Electronics,11,145.0,2026-04-11,customer10@company.com,12345670010,North,pending
+11,Customer 11,Clothing,12,157.5,2026-04-12,customer11@company.com,12345670011,South,shipped
+12,Customer 12,Food,13,170.0,2026-04-13,customer12@company.com,12345670012,East,completed
+13,Customer 13,Books,14,182.5,2026-04-14,customer13@company.com,12345670013,West,pending
+14,Customer 14,Toys,15,195.0,2026-04-15,customer14@company.com,12345670014,Central,shipped
+15,Customer 15,Electronics,1,207.5,2026-04-16,customer15@company.com,12345670015,North,completed
+16,Customer 16,Clothing,2,220.0,2026-04-17,customer16@company.com,12345670016,South,pending
+17,Customer 17,Food,3,232.5,2026-04-18,customer17@company.com,12345670017,East,shipped
+18,Customer 18,Books,4,245.0,2026-04-19,customer18@company.com,12345670018,West,completed
+19,Customer 19,Toys,5,257.5,2026-04-20,customer19@company.com,12345670019,Central,pending
+20,Customer 20,Electronics,6,270.0,2026-04-21,customer20@company.com,12345670020,North,shipped
